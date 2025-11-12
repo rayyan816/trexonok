@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trexon | Electric Future</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="images/logo.png" alt="Trexon Logo" class="logo">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="models.html">Models</a></li>
+                <li><a href="build.html">Build Yours</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <div class="menu-toggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <div class="spacer-clearance"></div>
+
+    <section class="home-hero">
+        <div class="overlay">
+            <h1>Trexon. Drive the Future.</h1>
+            <p>
+                Trexon isn't just a new car brand—it's the culmination of a decade-long **revolution in mobility**. 
+                We began with one audacious idea: to tear down the walls between the cutting-edge of automotive 
+                technology and the everyday driver. The result is a vehicle that doesn't just anticipate your next
+                move, it **redefines your journey**.
+                <br><br>
+                Experience true unconstrained freedom with our proprietary **Quadra-Drive All-Wheel System**, and 
+                the next generation of our **Trexon Pilot Autonomy Suite**. All wrapped in a 
+                sculptural, aerodynamic design that's as efficient as it is breathtaking.
+            </p>
+            <a href="models.html" class="btn">Explore Models</a>
+        </div>
+    </section>
+
+    <section class="tagline-section">
+        <div class="tagline-content">
+            <h2><span class="title-blue">The Future</span> of Driving</h2>
+            <div class="feature-box">
+                <h3><span class="neon-green">⚡ All Electric</span></h3>
+                <p>
+                    A relentless commitment to pure, sustainable power,
+                    zero emissions, and a battery architecture designed for the future. Drive clean, feel the rush.
+                </p>
+            </div>
+            
+            <div class="feature-box">
+                <h3><span class="electric-blue">🚗 All Performance</span></h3>
+                <p>
+                    Experience instant, neck-snapping e-torque delivered by our proprietary drivetrain, 
+                    guaranteeing unparalleled agility and thrilling acceleration on demand.
+                </p>
+            </div>
+            <a href="build.html" class="btn">Build Your Trexon</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Trexon Motors. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+        menuToggle.addEventListener('click', () => {
+          navUl.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

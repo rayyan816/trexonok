@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trexon | Build Yours</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html"><img src="images/logo.png" alt="Trexon Logo" class="logo"></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="models.html">Models</a></li>
+            <li><a href="build.html" class="active">Build Yours</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i> 
+        </div>
+    </nav>
+
+    <div class="spacer-clearance"></div>
+    
+    <section class="car-configurator">
+        <div class="container">
+            <h1>Design Your Trexon</h1>
+            <p class="section-description">
+                Personalize every detail of your electric vehicle, from performance to finish.
+            </p>
+
+            <div class="config-main">
+
+                <div class="config-visual-panel">
+                    <div class="car-display-area">
+                        <img id="main-car-image" src="images/trexon1_white.png" alt="Configured Trexon Model">
+                    </div>
+                </div>
+
+                <div class="config-steps-panel">
+                    
+                    <div class="config-steps">
+                        
+                        <div id="step-model" class="config-step active-step">
+                            <h2>Step 1: Choose Your Model</h2>
+                            <div class="model-selection-grid">
+                                
+                                <div class="config-option selected" data-model="Sport Plus 360 X" data-base-price="95000">
+                                    <h3>Sport Plus 360 X</h3>
+                                    <p>950 HP | Range: 360 mi</p>
+                                    <p>Starting at $95,000</p>
+                                </div>
+                                
+                                <div class="config-option" data-model="Samseron 333" data-base-price="68000">
+                                    <h3>Samseron 333</h3>
+                                    <p>600 HP | Range: 330 mi</p>
+                                    <p>Starting at $68,000</p>
+                                </div>
+                                
+                                <div class="config-option" data-model="Sniperward 4K" data-base-price="125000">
+                                    <h3>Sniperward 4K</h3>
+                                    <p>1050 HP | Range: 420 mi</p>
+                                    <p>Starting at $125,000</p>
+                                </div>
+                                
+                            </div>
+                            <button class="btn-next" data-next-step="step-performance">Next: Performance</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+                        
+                        <div id="step-performance" class="config-step hidden-step">
+                            <h2>Step 2: Performance Version</h2>
+                            <div class="performance-options model-selection-grid">
+                                <div class="config-option" data-performance="Standard" data-price="0">
+                                    <h3>Standard</h3>
+                                    <p>Full power and range. (+$0)</p>
+                                </div>
+                                <div class="config-option" data-performance="Sport 7" data-price="10000">
+                                    <h3>Sport 7 Upgrade</h3>
+                                    <p>Track-ready suspension, upgraded brakes. (+$10,000)</p>
+                                </div>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-model">Back</button>
+                            <button class="btn-next" data-next-step="step-drivetrain" disabled>Next: Drivetrain</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+
+                        <div id="step-drivetrain" class="config-step hidden-step">
+                            <h2>Step 3: Select Drivetrain</h2>
+                            <div class="drivetrain-options model-selection-grid">
+                                <div class="config-option" data-drivetrain="RWD" data-price="0">
+                                    <h3>Rear-Wheel Drive (RWD)</h3>
+                                    <p>Standard traction, lower cost. (+$0)</p>
+                                </div>
+                                <div class="config-option" data-drivetrain="AWD" data-price="5000">
+                                    <h3>All-Wheel Drive (AWD)</h3>
+                                    <p>Superior traction and performance. (+$5,000)</p>
+                                </div>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-performance">Back</button>
+                            <button class="btn-next" data-next-step="step-exterior" disabled>Next: Exterior</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+
+
+                        <div id="step-exterior" class="config-step hidden-step">
+                            <h2>Step 4: Choose Exterior Color</h2>
+                            <p class="section-description">Watch the car image update as you select a new color.</p>
+                            <div class="color-options">
+                                <button class="color-btn" data-color="Trexon White" data-price="0" data-image-suffix="white" style="background-color: #ffffff;"></button>
+                                <button class="color-btn" data-color="Electric Blue Metallic" data-price="1500" data-image-suffix="blue" style="background-color: #1a4d8c;"></button>
+                                <button class="color-btn" data-color="Abyssal Black" data-price="1200" data-image-suffix="black" style="background-color: #111111;"></button>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-drivetrain">Back</button>
+                            <button class="btn-next" data-next-step="step-wheels" disabled>Next: Wheels</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+
+                        <div id="step-wheels" class="config-step hidden-step">
+                            <h2>Step 5: Select Wheels</h2>
+                            <div class="wheel-options model-selection-grid">
+                                <div class="config-option" data-wheels="19-inch Aero" data-price="0">
+                                    <h3>19-inch Aero</h3>
+                                    <p>Increased efficiency. (+$0)</p>
+                                </div>
+                                <div class="config-option" data-wheels="21-inch Vortex" data-price="2500">
+                                    <h3>21-inch Vortex Rims</h3>
+                                    <p>Performance look. (+$2,500)</p>
+                                </div>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-exterior">Back</button>
+                            <button class="btn-next" data-next-step="step-interior-features" disabled>Next: Interior</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+
+
+                        <div id="step-interior-features" class="config-step hidden-step">
+                            <h2>Step 6: Interior Customization</h2>
+                            <div class="feature-options">
+                                
+                                <h3>Steering Wheel Shape</h3>
+                                <div class="steering-options model-selection-grid">
+                                    <div class="config-option" data-steering="Round Wheel" data-price="0">
+                                        <h4>Round Wheel</h4>
+                                        <p>Traditional ergonomic shape. (+$0)</p>
+                                    </div>
+                                    <div class="config-option" data-steering="Yoke Steering" data-price="1000">
+                                        <h4>Yoke Steering</h4>
+                                        <p>Modern, low-profile design. (+$1,000)</p>
+                                    </div>
+                                </div>
+                                
+                                <h3>Seating</h3>
+                                <div class="seat-options model-selection-grid">
+                                    <div class="config-option" data-seats="Standard Seats" data-price="0">
+                                        <h4>Standard Seats</h4>
+                                        <p>Manual adjustment. (+$0)</p>
+                                    </div>
+                                    <div class="config-option" data-seats="Electric Power Seats" data-price="1500">
+                                        <h4>Electric Power Seats</h4>
+                                        <p>12-way adjustable memory seats. (+$1,500)</p>
+                                    </div>
+                                </div>
+                                
+                                <h3>Doors</h3>
+                                <div class="door-options model-selection-grid">
+                                    <div class="config-option" data-doors="Manual Entry" data-price="0">
+                                        <h4>Manual Entry</h4>
+                                        <p>Standard operation. (+$0)</p>
+                                    </div>
+                                    <div class="config-option" data-doors="Automatic Power Doors" data-price="2000">
+                                        <h4>Automatic Power Doors</h4>
+                                        <p>Motorized soft-close doors. (+$2,000)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-wheels">Back</button>
+                            <button class="btn-next" data-next-step="step-autopilot" disabled>Next: Autopilot</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+                        
+                        <div id="step-autopilot" class="config-step hidden-step">
+                            <h2>Step 7: Autonomy Suite</h2>
+                            <div class="autopilot-options model-selection-grid">
+                                <div class="config-option" data-autopilot="Basic Assist" data-price="0">
+                                    <h3>Basic Assist</h3>
+                                    <p>Traffic-Aware Cruise Control, Emergency Braking. (+$0)</p>
+                                </div>
+                                <div class="config-option" data-autopilot="Trexon Pilot" data-price="8000">
+                                    <h3>Trexon Pilot (Full Autonomy)</h3>
+                                    <p>Full Self-Driving Capability. (+$8,000)</p>
+                                </div>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-interior-features">Back</button>
+                            <button class="btn-next" data-next-step="step-interior-finish" disabled>Next: Interior Finish</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+                        
+                        <div id="step-interior-finish" class="config-step hidden-step">
+                            <h2>Step 8: Select Interior Finish</h2>
+                            <div class="interior-options model-selection-grid">
+                                <div class="config-option" data-interior="Standard Fabric" data-price="0">
+                                    <h3>Standard Fabric (Grey)</h3>
+                                    <p>No extra cost</p>
+                                </div>
+                                <div class="config-option" data-interior="Premium Vegan Leather" data-price="3000">
+                                    <h3>Premium Vegan Leather (Black)</h3>
+                                    <p>+$3,000</p>
+                                </div>
+                            </div>
+                            <button class="btn-back" data-prev-step="step-autopilot">Back</button>
+                            <button class="btn-next" data-next-step="step-summary" disabled>Next: Summary</button>
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+                        
+                        <div id="step-summary" class="config-step hidden-step">
+                            <h2>Step 9: Review and Order</h2>
+                            <div class="summary-details">
+                                <div class="review-item"><strong>Model:</strong> <span id="summary-model">N/A</span></div>
+                                <div class="review-item"><strong>Performance:</strong> <span id="summary-performance">N/A</span></div>
+                                <div class="review-item"><strong>Drivetrain:</strong> <span id="summary-drivetrain">N/A</span></div>
+                                <div class="review-item"><strong>Exterior:</strong> <span id="summary-exterior">N/A</span></div>
+                                <div class="review-item"><strong>Wheels:</strong> <span id="summary-wheels">N/A</span></div>
+                                <div class="review-item"><strong>Steering:</strong> <span id="summary-steering">N/A</span></div>
+                                <div class="review-item"><strong>Seats:</strong> <span id="summary-seats">N/A</span></div>
+                                <div class="review-item"><strong>Doors:</strong> <span id="summary-doors">N/A</span></div>
+                                <div class="review-item"><strong>Autonomy:</strong> <span id="summary-autopilot">N/A</span></div>
+                                <div class="review-item"><strong>Interior Finish:</strong> <span id="summary-interior-finish">N/A</span></div>
+                            </div>
+
+                            <div class="summary-actions">
+                                <button type="button" class="btn btn-back" data-prev-step="step-interior-finish">Back</button>
+                                <a href="order.html" class="btn btn-primary" id="place-order-btn" role="button">Place Order</a>
+                            </div>
+                            
+                            <div class="price-summary-bar">
+                                <h3>Total Price: <span id="total-price">$0</span></h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Trexon Motors. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trexon | Complete Your Order</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html"><img src="images/logo.png" alt="Trexon Logo" class="logo"></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="models.html">Models</a></li>
+            <li><a href="build.html">Build Yours</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i> 
+        </div>
+    </nav>
+    <div class="spacer-clearance"></div>
+    
+    <section class="order-form-page">
+        <div class="container">
+            
+            <div id="final-config-output">
+                </div>
+
+            <form id="final-customer-form" class="customer-form final-order-form"> 
+                <h1>Complete Your Order</h1>
+                <p class="section-description">
+                    Thank you for designing your Trexon! Please fill in your contact details. We will contact you within 24 hours to confirm your specifications and finalize the delivery.
+                </p>
+
+                <div class="form-group">
+                    <input type="text" id="customerName" name="customerName" placeholder=" " required>
+                    <label for="customerName">Full Name</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="email" id="customerEmail" name="customerEmail" placeholder=" " required>
+                    <label for="customerEmail">Email Address</label>
+                </div>
+                
+                <div class="form-group">
+                    <input type="tel" id="customerPhone" name="customerPhone" placeholder=" " required>
+                    <label for="customerPhone">Phone Number</label>
+                </div>
+                
+                <div class="summary-actions" style="justify-content: center;">
+                    <button type="submit" class="btn btn-primary" id="submit-final-order" style="flex-grow: 0; width: 80%;">Submit Final Order Request</button>
+                </div>
+            </form>
+            
+            <p id="submission-message"></p>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Trexon Motors. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script> 
+</body>
+</html>
